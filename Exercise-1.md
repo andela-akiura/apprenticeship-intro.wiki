@@ -15,4 +15,4 @@ Create a simple NodeJS app that exposes the following endpoints:
 - PostgreSQL
 
 ### App structure
-See this [repo](https://scotch.io/tutorials/build-a-restful-api-using-node-and-express-4) for your example.
+Use this [article](https://scotch.io/tutorials/build-a-restful-api-using-node-and-express-4) as your guide.
